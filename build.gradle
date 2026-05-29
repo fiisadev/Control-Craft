@@ -170,13 +170,13 @@ dependencies {
     compileOnly fg.deobf("vazkii.patchouli:Patchouli:${patchouli_version}:api")
     runtimeOnly fg.deobf("vazkii.patchouli:Patchouli:${patchouli_version}")
 
-    implementation fg.deobf("org.valkyrienskies:valkyrienskies-120-forge:${vs2_version}") { transitive = false
-        exclude group: 'org.valkyrienskies.core', module: ''
-        exclude group: "com.simibubi.create"
-        exclude group: "io.github.fabricators_of_create"
-        exclude group: "dev.engine-room"
-        exclude group: "dev.engine_room"
-    }
+//    implementation fg.deobf("org.valkyrienskies:valkyrienskies-120-forge:${vs2_version}") { transitive = false
+//        exclude group: 'org.valkyrienskies.core', module: ''
+//        exclude group: "com.simibubi.create"
+//        exclude group: "io.github.fabricators_of_create"
+//        exclude group: "dev.engine-room"
+//        exclude group: "dev.engine_room"
+//    }
     implementation("org.valkyrienskies.core:api:${vscore_version}") { transitive = false
         exclude group: 'org.joml', module: ''
     }
@@ -186,6 +186,7 @@ dependencies {
     implementation("org.valkyrienskies.core:internal:${vscore_version}") { transitive = false
         exclude group: 'org.joml', module: ''
     }
+    implementation fg.deobf("libs:valkyrienskies-forge:2.5.0W")
 
     implementation fg.deobf("libs:spark-1.10.53:forge")
 
